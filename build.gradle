@@ -7,7 +7,7 @@ version = '0.1.0'
 nextflowPlugin {
     nextflowVersion = '24.10.0'
 
-    provider = 'evanfloden'
+    provider = 'PhylaTech'
     description = 'Track Nextflow workflow runs in Notion'
     className = 'nextflow.notion.NotionPlugin'
     extensionPoints = [
